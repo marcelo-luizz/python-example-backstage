@@ -9,6 +9,6 @@ metadata:
     github.com/project-slug: marcelo-luizz/python-example-backstage
     backstage.io/techdocs-ref: dir:.
 spec:
-  type: service
-  owner: dev-team
-  lifecycle: experimental
+  type: website
+  lifecycle: production
+  owner: group:default/backstage-admin  
